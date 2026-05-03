@@ -3,12 +3,7 @@
 This repository contains a full Vision-Language-Action (VLA) pipeline for a simulated robotic pick-and-place task. It demonstrates an agentic, hierarchical approach to robotic control, bridging high-level natural language instructions to low-level continuous motor commands entirely on consumer hardware.
 
 
-<div align="center">
-  <h3>System Demonstration Video</h3>
-  <video src="source/VLAPicking_2.mp4VLAPicking_2.mp4" width="512" controls muted autoplay loop>
-    Your browser does not support the video tag.
-  </video>
-</div>
+![Demo Video](source/VLAPicking_2.gif)
 
 ## 🧠 System Architecture
 
